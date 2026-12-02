@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-02T16:53",
+  "updated": "2026-12-02T17:56",
   "date": "2026-12-02",
   "composite": "NEUTRO",
   "latest": {
     "date": "2026-12-02",
-    "ts": "2026-12-02T16:53",
+    "ts": "2026-12-02T17:56",
     "pc_equity": null,
     "pc_total": 0.88,
     "pc_index": 1.1,
-    "vix": 18.89,
+    "vix": 18.43,
     "skew": 152.58,
     "vstoxx": null,
     "stoxx50": 6210.5898,
     "hyg_iei": 0.89376699,
     "hyg_iei_src": "MI",
-    "eem_spy": 0.08092153,
-    "copper_gold": 0.00153583,
-    "tip_ief": 1.15240464,
-    "dxy": 104.841,
-    "eurusd": 1.084,
+    "eem_spy": 0.08109804,
+    "copper_gold": 0.0015387,
+    "tip_ief": 1.15191202,
+    "dxy": 104.811,
+    "eurusd": 1.0844,
     "yield_curve": null,
     "yield_curve_src": null,
-    "stoxx_spy": 8.39927213,
-    "stoxx_eem": 103.79526698,
+    "stoxx_spy": 8.37977953,
+    "stoxx_eem": 103.32900424,
     "btp_bund": null
   },
   "signals": {
     "vix": {
-      "value": 18.89,
-      "percentile": 74.3,
+      "value": 18.43,
+      "percentile": 66.8,
       "signal": "NEUTRAL",
-      "ma50": 19.9412,
+      "ma50": 19.932,
       "trend": "SOTTO MA50"
     },
     "skew": {
@@ -78,35 +78,35 @@
       "trend": "SOPRA MA50"
     },
     "eem_spy": {
-      "value": 0.08092153,
-      "percentile": 9.8,
+      "value": 0.08109804,
+      "percentile": 10.7,
       "signal": "RISK-OFF",
       "ma50": 0.0821,
       "trend": "SOTTO MA50"
     },
     "copper_gold": {
-      "value": 0.00153583,
-      "percentile": 50.9,
+      "value": 0.0015387,
+      "percentile": 51.9,
       "signal": "NEUTRAL",
       "ma50": 0.0016,
       "trend": "SOTTO MA50"
     },
     "tip_ief": {
-      "value": 1.15240464,
-      "percentile": 27.6,
+      "value": 1.15191202,
+      "percentile": 24.8,
       "signal": "NEUTRAL",
       "ma50": 1.1622,
       "trend": "SOTTO MA50"
     },
     "dxy": {
-      "value": 104.841,
+      "value": 104.811,
       "percentile": 100.0,
       "signal": "FEAR",
-      "ma50": 102.578,
+      "ma50": 102.5774,
       "trend": "SOPRA MA50"
     },
     "eurusd": {
-      "value": 1.084,
+      "value": 1.0844,
       "percentile": 7.9,
       "signal": "RISK-OFF",
       "ma50": 1.1135,
@@ -120,17 +120,17 @@
       "trend": null
     },
     "stoxx_spy": {
-      "value": 8.39927213,
-      "percentile": 71.0,
+      "value": 8.37977953,
+      "percentile": 68.7,
       "signal": "NEUTRAL",
-      "ma50": 8.1883,
+      "ma50": 8.1879,
       "trend": "SOPRA MA50"
     },
     "stoxx_eem": {
-      "value": 103.79526698,
+      "value": 103.32900424,
       "percentile": 93.0,
       "signal": "RISK-ON",
-      "ma50": 99.8701,
+      "ma50": 99.8608,
       "trend": "SOPRA MA50"
     },
     "btp_bund": {
@@ -4925,25 +4925,25 @@
     },
     {
       "date": "2026-12-02",
-      "ts": "2026-12-02T16:53",
+      "ts": "2026-12-02T17:56",
       "pc_equity": null,
       "pc_total": 0.88,
       "pc_index": 1.1,
-      "vix": 18.89,
+      "vix": 18.43,
       "skew": 152.58,
       "vstoxx": null,
       "stoxx50": 6210.5898,
       "hyg_iei": 0.89376699,
       "hyg_iei_src": "MI",
-      "eem_spy": 0.08092153,
-      "copper_gold": 0.00153583,
-      "tip_ief": 1.15240464,
-      "dxy": 104.841,
-      "eurusd": 1.084,
+      "eem_spy": 0.08109804,
+      "copper_gold": 0.0015387,
+      "tip_ief": 1.15191202,
+      "dxy": 104.811,
+      "eurusd": 1.0844,
       "yield_curve": null,
       "yield_curve_src": null,
-      "stoxx_spy": 8.39927213,
-      "stoxx_eem": 103.79526698,
+      "stoxx_spy": 8.37977953,
+      "stoxx_eem": 103.32900424,
       "btp_bund": null
     }
   ]
