@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-12T06:51",
+  "updated": "2026-12-12T11:16",
   "date": "2026-12-11",
   "composite": "CAUTO",
   "latest": {
     "date": "2026-12-11",
-    "ts": "2026-12-12T06:51",
+    "ts": "2026-12-12T11:16",
     "pc_equity": null,
     "pc_total": 0.91,
     "pc_index": 1.11,
@@ -12,7 +12,7 @@
     "skew": 140.92,
     "vstoxx": null,
     "stoxx50": 6075.4302,
-    "hyg_iei": 0.89226436,
+    "hyg_iei": 0.890878,
     "hyg_iei_src": "MI",
     "eem_spy": 0.08124318,
     "copper_gold": 0.00143949,
@@ -71,10 +71,10 @@
   },
   "ratios": {
     "hyg_iei": {
-      "value": 0.89226436,
-      "percentile": 44.8,
+      "value": 0.890878,
+      "percentile": 31.0,
       "signal": "NEUTRAL",
-      "ma50": 0.8926,
+      "ma50": 0.8925,
       "trend": "SOTTO MA50"
     },
     "eem_spy": {
@@ -5086,7 +5086,7 @@
     },
     {
       "date": "2026-12-11",
-      "ts": "2026-12-12T06:51",
+      "ts": "2026-12-12T11:16",
       "pc_equity": null,
       "pc_total": 0.91,
       "pc_index": 1.11,
@@ -5094,7 +5094,7 @@
       "skew": 140.92,
       "vstoxx": null,
       "stoxx50": 6075.4302,
-      "hyg_iei": 0.89226436,
+      "hyg_iei": 0.890878,
       "hyg_iei_src": "MI",
       "eem_spy": 0.08124318,
       "copper_gold": 0.00143949,
