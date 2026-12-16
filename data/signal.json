@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-16T03:16",
-  "date": "2026-12-15",
-  "composite": "CAUTO",
+  "updated": "2026-12-16T06:51",
+  "date": "2026-12-14",
+  "composite": "RISK-OFF",
   "latest": {
-    "date": "2026-12-15",
-    "ts": "2026-12-16T03:16",
+    "date": "2026-12-14",
+    "ts": "2026-12-16T06:51",
     "pc_equity": null,
-    "pc_total": 1.01,
-    "pc_index": 1.15,
-    "vix": 25.4,
-    "skew": 135.63,
+    "pc_total": 1.04,
+    "pc_index": 1.22,
+    "vix": 24.61,
+    "skew": 143.61,
     "vstoxx": null,
     "stoxx50": 6075.1499,
     "hyg_iei": 0.89190548,
     "hyg_iei_src": "MI",
     "eem_spy": 0.08095436,
-    "copper_gold": 0.00144213,
+    "copper_gold": 0.00141885,
     "tip_ief": 1.14256221,
-    "dxy": 105.967,
-    "eurusd": 1.0743,
+    "dxy": 105.92,
+    "eurusd": 1.0785,
     "yield_curve": null,
     "yield_curve_src": null,
     "stoxx_spy": 8.71076653,
@@ -27,16 +27,16 @@
   },
   "signals": {
     "vix": {
-      "value": 25.4,
-      "percentile": 91.9,
+      "value": 24.61,
+      "percentile": 91.0,
       "signal": "FEAR",
       "ma50": 21.2856,
       "trend": "SOPRA MA50"
     },
     "skew": {
-      "value": 135.63,
-      "percentile": 13.5,
-      "signal": "GREED",
+      "value": 143.61,
+      "percentile": 51.6,
+      "signal": "NEUTRAL",
       "ma50": 149.3428,
       "trend": "SOTTO MA50"
     },
@@ -55,17 +55,17 @@
       "trend": null
     },
     "pc_total": {
-      "value": 1.01,
+      "value": 1.04,
       "percentile": 96.7,
       "signal": "FEAR",
-      "ma50": 0.9255,
+      "ma50": 0.9265,
       "trend": "SOPRA MA50"
     },
     "pc_index": {
-      "value": 1.15,
-      "percentile": 77.0,
-      "signal": "NEUTRAL",
-      "ma50": 1.0668,
+      "value": 1.22,
+      "percentile": 88.5,
+      "signal": "FEAR",
+      "ma50": 1.069,
       "trend": "SOPRA MA50"
     }
   },
@@ -85,9 +85,9 @@
       "trend": "SOTTO MA50"
     },
     "copper_gold": {
-      "value": 0.00144213,
-      "percentile": 20.6,
-      "signal": "NEUTRAL",
+      "value": 0.00141885,
+      "percentile": 16.1,
+      "signal": "RISK-OFF",
       "ma50": 0.0016,
       "trend": "SOTTO MA50"
     },
@@ -99,15 +99,15 @@
       "trend": "SOTTO MA50"
     },
     "dxy": {
-      "value": 105.967,
-      "percentile": 100.0,
+      "value": 105.92,
+      "percentile": 99.6,
       "signal": "FEAR",
-      "ma50": 103.1451,
+      "ma50": 103.1443,
       "trend": "SOPRA MA50"
     },
     "eurusd": {
-      "value": 1.0743,
-      "percentile": 0.9,
+      "value": 1.0785,
+      "percentile": 4.9,
       "signal": "RISK-OFF",
       "ma50": 1.1061,
       "trend": "SOTTO MA50"
@@ -150,12 +150,12 @@
         "vstoxx"
       ],
       "driver": "VIX · P/C Equity · P/C Total · SKEW · VSTOXX",
-      "score": -60.0,
+      "score": -80.0,
       "regime": "RISK-OFF",
       "probabilita": {
         "risk_on": 0,
-        "neutro": 40,
-        "risk_off": 60
+        "neutro": 20,
+        "risk_off": 80
       }
     },
     "medio": {
@@ -163,12 +163,12 @@
       "copertura": 100,
       "dati_mancanti": [],
       "driver": "HYG/IEI · EEM/SPY · Rame/Oro · TIP/IEF · EUR/USD",
-      "score": -50.0,
+      "score": -75.0,
       "regime": "RISK-OFF",
       "probabilita": {
         "risk_on": 0,
-        "neutro": 50,
-        "risk_off": 50
+        "neutro": 25,
+        "risk_off": 75
       }
     },
     "lungo": {
@@ -5109,20 +5109,20 @@
     },
     {
       "date": "2026-12-14",
-      "ts": "2026-12-15T04:08",
+      "ts": "2026-12-16T06:51",
       "pc_equity": null,
-      "pc_total": 1.01,
-      "pc_index": 1.15,
+      "pc_total": 1.04,
+      "pc_index": 1.22,
       "vix": 24.61,
       "skew": 143.61,
       "vstoxx": null,
       "stoxx50": 6075.1499,
-      "hyg_iei": 0.890878,
+      "hyg_iei": 0.89190548,
       "hyg_iei_src": "MI",
       "eem_spy": 0.08095436,
-      "copper_gold": 0.0014233,
+      "copper_gold": 0.00141885,
       "tip_ief": 1.14256221,
-      "dxy": 105.956,
+      "dxy": 105.92,
       "eurusd": 1.0785,
       "yield_curve": null,
       "yield_curve_src": null,
