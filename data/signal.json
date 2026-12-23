@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-23T01:30",
+  "updated": "2026-12-23T02:59",
   "date": "2026-12-22",
   "composite": "CAUTO",
   "latest": {
     "date": "2026-12-22",
-    "ts": "2026-12-23T01:30",
+    "ts": "2026-12-23T02:59",
     "pc_equity": null,
-    "pc_total": 0.76,
-    "pc_index": 0.87,
+    "pc_total": 0.89,
+    "pc_index": 1.04,
     "vix": 17.35,
     "skew": 152.34,
     "vstoxx": null,
@@ -15,9 +15,9 @@
     "hyg_iei": 0.88046647,
     "hyg_iei_src": "MI",
     "eem_spy": 0.07866244,
-    "copper_gold": 0.00151695,
+    "copper_gold": 0.0015087,
     "tip_ief": 1.14726631,
-    "dxy": 106.166,
+    "dxy": 106.212,
     "eurusd": 1.0707,
     "yield_curve": null,
     "yield_curve_src": null,
@@ -55,17 +55,17 @@
       "trend": null
     },
     "pc_total": {
-      "value": 0.76,
-      "percentile": 24.2,
+      "value": 0.89,
+      "percentile": 63.6,
       "signal": "NEUTRAL",
-      "ma50": 0.9181,
+      "ma50": 0.9217,
       "trend": "SOTTO MA50"
     },
     "pc_index": {
-      "value": 0.87,
-      "percentile": 4.5,
-      "signal": "GREED",
-      "ma50": 1.0564,
+      "value": 1.04,
+      "percentile": 43.9,
+      "signal": "NEUTRAL",
+      "ma50": 1.0611,
       "trend": "SOTTO MA50"
     }
   },
@@ -85,8 +85,8 @@
       "trend": "SOTTO MA50"
     },
     "copper_gold": {
-      "value": 0.00151695,
-      "percentile": 45.6,
+      "value": 0.0015087,
+      "percentile": 41.2,
       "signal": "NEUTRAL",
       "ma50": 0.0015,
       "trend": "SOPRA MA50"
@@ -99,10 +99,10 @@
       "trend": "SOTTO MA50"
     },
     "dxy": {
-      "value": 106.166,
+      "value": 106.212,
       "percentile": 98.7,
       "signal": "FEAR",
-      "ma50": 103.548,
+      "ma50": 103.5489,
       "trend": "SOPRA MA50"
     },
     "eurusd": {
@@ -5247,10 +5247,10 @@
     },
     {
       "date": "2026-12-22",
-      "ts": "2026-12-23T01:30",
+      "ts": "2026-12-23T02:59",
       "pc_equity": null,
-      "pc_total": 0.76,
-      "pc_index": 0.87,
+      "pc_total": 0.89,
+      "pc_index": 1.04,
       "vix": 17.35,
       "skew": 152.34,
       "vstoxx": null,
@@ -5258,9 +5258,9 @@
       "hyg_iei": 0.88046647,
       "hyg_iei_src": "MI",
       "eem_spy": 0.07866244,
-      "copper_gold": 0.00151695,
+      "copper_gold": 0.0015087,
       "tip_ief": 1.14726631,
-      "dxy": 106.166,
+      "dxy": 106.212,
       "eurusd": 1.0707,
       "yield_curve": null,
       "yield_curve_src": null,
