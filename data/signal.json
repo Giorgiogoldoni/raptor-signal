@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-24T01:36",
+  "updated": "2026-12-24T02:58",
   "date": "2026-12-23",
   "composite": "CAUTO",
   "latest": {
     "date": "2026-12-23",
-    "ts": "2026-12-24T01:36",
+    "ts": "2026-12-24T02:58",
     "pc_equity": null,
-    "pc_total": 0.89,
-    "pc_index": 1.04,
+    "pc_total": 0.72,
+    "pc_index": 0.74,
     "vix": 15.68,
     "skew": 154.8,
     "vstoxx": null,
-    "stoxx50": 6173.0298,
+    "stoxx50": 6241.5,
     "hyg_iei": 0.88541562,
     "hyg_iei_src": "MI",
-    "eem_spy": 0.07779608,
-    "copper_gold": 0.00151337,
-    "tip_ief": 1.14797268,
-    "dxy": 106.336,
+    "eem_spy": 0.07752846,
+    "copper_gold": 0.0015115,
+    "tip_ief": 1.14865014,
+    "dxy": 106.235,
     "eurusd": 1.0703,
     "yield_curve": null,
     "yield_curve_src": null,
-    "stoxx_spy": 8.47129107,
-    "stoxx_eem": 108.89098254,
+    "stoxx_spy": 8.49831164,
+    "stoxx_eem": 109.61538462,
     "btp_bund": null
   },
   "signals": {
@@ -55,17 +55,17 @@
       "trend": null
     },
     "pc_total": {
-      "value": 0.89,
-      "percentile": 64.2,
-      "signal": "NEUTRAL",
-      "ma50": 0.9208,
+      "value": 0.72,
+      "percentile": 13.4,
+      "signal": "GREED",
+      "ma50": 0.9162,
       "trend": "SOTTO MA50"
     },
     "pc_index": {
-      "value": 1.04,
-      "percentile": 44.8,
-      "signal": "NEUTRAL",
-      "ma50": 1.0605,
+      "value": 0.74,
+      "percentile": 1.5,
+      "signal": "GREED",
+      "ma50": 1.0524,
       "trend": "SOTTO MA50"
     }
   },
@@ -78,31 +78,31 @@
       "trend": "SOTTO MA50"
     },
     "eem_spy": {
-      "value": 0.07779608,
+      "value": 0.07752846,
       "percentile": 0.4,
       "signal": "RISK-OFF",
       "ma50": 0.0805,
       "trend": "SOTTO MA50"
     },
     "copper_gold": {
-      "value": 0.00151337,
-      "percentile": 45.9,
+      "value": 0.0015115,
+      "percentile": 44.5,
       "signal": "NEUTRAL",
       "ma50": 0.0015,
       "trend": "SOPRA MA50"
     },
     "tip_ief": {
-      "value": 1.14797268,
-      "percentile": 19.2,
-      "signal": "RISK-OFF",
+      "value": 1.14865014,
+      "percentile": 20.5,
+      "signal": "NEUTRAL",
       "ma50": 1.1556,
       "trend": "SOTTO MA50"
     },
     "dxy": {
-      "value": 106.336,
-      "percentile": 99.1,
+      "value": 106.235,
+      "percentile": 98.7,
       "signal": "FEAR",
-      "ma50": 103.64,
+      "ma50": 103.638,
       "trend": "SOPRA MA50"
     },
     "eurusd": {
@@ -120,17 +120,17 @@
       "trend": null
     },
     "stoxx_spy": {
-      "value": 8.47129107,
-      "percentile": 83.0,
+      "value": 8.49831164,
+      "percentile": 87.8,
       "signal": "RISK-ON",
-      "ma50": 8.3501,
+      "ma50": 8.3506,
       "trend": "SOPRA MA50"
     },
     "stoxx_eem": {
-      "value": 108.89098254,
+      "value": 109.61538462,
       "percentile": 99.6,
       "signal": "RISK-ON",
-      "ma50": 103.7041,
+      "ma50": 103.7186,
       "trend": "SOPRA MA50"
     },
     "btp_bund": {
@@ -150,12 +150,12 @@
         "vstoxx"
       ],
       "driver": "VIX · P/C Equity · P/C Total · SKEW · VSTOXX",
-      "score": -20.0,
-      "regime": "CAUTO",
+      "score": 10.0,
+      "regime": "POSITIVO",
       "probabilita": {
-        "risk_on": 0,
-        "neutro": 80,
-        "risk_off": 20
+        "risk_on": 10,
+        "neutro": 90,
+        "risk_off": 0
       }
     },
     "medio": {
@@ -163,12 +163,12 @@
       "copertura": 100,
       "dati_mancanti": [],
       "driver": "HYG/IEI · EEM/SPY · Rame/Oro · TIP/IEF · EUR/USD",
-      "score": -75.0,
+      "score": -56.2,
       "regime": "RISK-OFF",
       "probabilita": {
         "risk_on": 0,
-        "neutro": 25,
-        "risk_off": 75
+        "neutro": 44,
+        "risk_off": 56
       }
     },
     "lungo": {
@@ -5270,25 +5270,25 @@
     },
     {
       "date": "2026-12-23",
-      "ts": "2026-12-24T01:36",
+      "ts": "2026-12-24T02:58",
       "pc_equity": null,
-      "pc_total": 0.89,
-      "pc_index": 1.04,
+      "pc_total": 0.72,
+      "pc_index": 0.74,
       "vix": 15.68,
       "skew": 154.8,
       "vstoxx": null,
-      "stoxx50": 6173.0298,
+      "stoxx50": 6241.5,
       "hyg_iei": 0.88541562,
       "hyg_iei_src": "MI",
-      "eem_spy": 0.07779608,
-      "copper_gold": 0.00151337,
-      "tip_ief": 1.14797268,
-      "dxy": 106.336,
+      "eem_spy": 0.07752846,
+      "copper_gold": 0.0015115,
+      "tip_ief": 1.14865014,
+      "dxy": 106.235,
       "eurusd": 1.0703,
       "yield_curve": null,
       "yield_curve_src": null,
-      "stoxx_spy": 8.47129107,
-      "stoxx_eem": 108.89098254,
+      "stoxx_spy": 8.49831164,
+      "stoxx_eem": 109.61538462,
       "btp_bund": null
     }
   ]
