@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T03:25",
+  "updated": "2027-01-01T16:10",
   "date": "2026-12-31",
   "composite": "CAUTO",
   "latest": {
     "date": "2026-12-31",
-    "ts": "2027-01-01T03:25",
+    "ts": "2027-01-01T16:10",
     "pc_equity": null,
     "pc_total": 0.95,
     "pc_index": 1.15,
@@ -17,7 +17,7 @@
     "eem_spy": 0.07799173,
     "copper_gold": null,
     "tip_ief": 1.15442981,
-    "dxy": 107.447,
+    "dxy": 107.44,
     "eurusd": 1.0597,
     "yield_curve": null,
     "yield_curve_src": null,
@@ -99,10 +99,10 @@
       "trend": "SOPRA MA50"
     },
     "dxy": {
-      "value": 107.447,
+      "value": 107.44,
       "percentile": 100.0,
       "signal": "FEAR",
-      "ma50": 104.1368,
+      "ma50": 104.1367,
       "trend": "SOPRA MA50"
     },
     "eurusd": {
@@ -5388,7 +5388,7 @@
     },
     {
       "date": "2026-12-31",
-      "ts": "2027-01-01T03:25",
+      "ts": "2027-01-01T16:10",
       "pc_equity": null,
       "pc_total": 0.95,
       "pc_index": 1.15,
@@ -5401,7 +5401,7 @@
       "eem_spy": 0.07799173,
       "copper_gold": null,
       "tip_ief": 1.15442981,
-      "dxy": 107.447,
+      "dxy": 107.44,
       "eurusd": 1.0597,
       "yield_curve": null,
       "yield_curve_src": null,
